@@ -1,4 +1,4 @@
-![Welcome to my GitHub](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:0F766E&height=170&section=header&text=Welcome%20to%20my%20GitHub&fontSize=36&fontColor=FFFFFF&fontAlignY=36)
+![ISEOLIN's GITHUB](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=10&height=200&section=header&text=ISEOLIN%27s%20GITHUB&fontSize=50&fontColor=FFFFFF&animation=twinkling&fontAlign=68&fontAlignY=36)
 
 ## 안녕하세요이서린입니다잘부탁드립니다 👋
 
