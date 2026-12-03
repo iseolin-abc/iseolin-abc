@@ -1,16 +1,18 @@
-## Hi there 👋
+![Welcome to my GitHub](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:0F766E&height=170&section=header&text=Welcome%20to%20my%20GitHub&fontSize=36&fontColor=FFFFFF&fontAlignY=36)
 
-<!--
-**iseolin-abc/iseolin-abc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 안녕하세요이서린입니다잘부탁드립니다 👋
 
-Here are some ideas to get you started:
+단국대학교 소프트웨어학과에 재학중입니다!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 대표 프로젝트 · Campus Table
+
+대학 구내식당 메뉴를 확인하고 주문할 수 있는 웹 서비스입니다. 팀 프로젝트로 함께 개발했습니다.
+
+[프론트엔드 저장소](https://github.com/Campus-Table/frontend) · [백엔드 저장소](https://github.com/Campus-Table/backend)
+
+### 백엔드 기술 스택
+
+![Java](https://img.shields.io/badge/Java-B45309?style=flat-square)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-35682D?style=flat-square&logo=springboot&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-A41E11?style=flat-square&logo=redis&logoColor=white)
