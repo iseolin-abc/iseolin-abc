@@ -5,7 +5,7 @@
 </p>
 안녕하세요이서린입니다잘부탁드립니다 👋
 
-## 대표 프로젝트 · Campus Table
+## 대표 프로젝트 | Campus Table
 
 Campus Table은 대학 구내식당 메뉴를 확인하고 선주문할 수 있는 웹 서비스로, 네이버 클라우드 Literacy 부트캠프 과정에서 진행한 팀 프로젝트입니다.
 
@@ -19,3 +19,24 @@ Campus Table은 대학 구내식당 메뉴를 확인하고 선주문할 수 있�
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-35682D?style=flat-square&logo=springboot&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-A41E11?style=flat-square&logo=redis&logoColor=white)
+
+## Technical Skills | 기술 스택
+
+### Languages
+
+![Java](https://img.shields.io/badge/Java-E76F00?style=flat-square)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+### Backend & Data
+
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-35682D?style=flat-square&logo=springboot&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-A41E11?style=flat-square&logo=redis&logoColor=white)
+
+### Cloud & Deployment
+
+![NAVER Cloud](https://img.shields.io/badge/NAVER%20Cloud-Object%20Storage-008F4C?style=flat-square)
+![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2463B3?style=flat-square&logo=githubactions&logoColor=white)
+![systemd](https://img.shields.io/badge/systemd-444444?style=flat-square)
