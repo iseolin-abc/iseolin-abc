@@ -1,14 +1,17 @@
-<img width="100%" alt="ISEOLIN's GITHUB" src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=10&amp;height=200&amp;section=header&amp;text=ISEOLIN%27s%20GITHUB&amp;fontSize=50&amp;fontColor=FFFFFF&amp;animation=twinkling&amp;fontAlign=50&amp;fontAlignY=36">
+<img width="100%" alt="LEE SEORIN" src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=10&amp;height=200&amp;section=header&amp;text=LEE%20SEORIN&amp;fontSize=50&amp;fontColor=FFFFFF&amp;animation=twinkling&amp;fontAlign=50&amp;fontAlignY=36">
 
-## 안녕하세요, 이서린입니다! 👋
-
-단국대학교 소프트웨어학과에 재학 중입니다.
+<p align="center">
+  <img alt="Software / Cloud Engineer" src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=22&amp;duration=3500&amp;pause=1500&amp;color=36BCF7&amp;center=true&amp;vCenter=true&amp;width=520&amp;height=50&amp;lines=Software+%2F+Cloud+Engineer">
+</p>
+안녕하세요이서린입니다잘부탁드립니다 👋
 
 ## 대표 프로젝트 · Campus Table
 
 Campus Table은 대학 구내식당 메뉴를 확인하고 선주문할 수 있는 웹 서비스로, 네이버 클라우드 Literacy 부트캠프 과정에서 진행한 팀 프로젝트입니다.
 
-[프론트엔드 저장소](https://github.com/Campus-Table/frontend) · [백엔드 저장소](https://github.com/Campus-Table/backend)
+[![GitHub Organization](https://img.shields.io/badge/GitHub-Organization-475569?style=flat-square&logo=github&logoColor=white&labelColor=181717)](https://github.com/Campus-Table)
+[![GitHub Frontend](https://img.shields.io/badge/GitHub-Frontend-2563EB?style=flat-square&logo=github&logoColor=white&labelColor=181717)](https://github.com/Campus-Table/frontend)
+[![GitHub Backend](https://img.shields.io/badge/GitHub-Backend-EA580C?style=flat-square&logo=github&logoColor=white&labelColor=181717)](https://github.com/Campus-Table/backend)
 
 ### 백엔드 기술 스택
 
