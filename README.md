@@ -1,4 +1,4 @@
-![ISEOLIN's GITHUB](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=10&height=200&section=header&text=ISEOLIN%27s%20GITHUB&fontSize=50&fontColor=FFFFFF&animation=twinkling&fontAlign=68&fontAlignY=36)
+<img width="100%" alt="ISEOLIN's JIP" src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=10&amp;height=200&amp;section=header&amp;text=ISEOLIN%27s%20GITHUB&amp;fontSize=50&amp;fontColor=FFFFFF&amp;animation=twinkling&amp;fontAlign=50&amp;fontAlignY=36">
 
 ## 안녕하세요이서린입니다잘부탁드립니다 👋
 
